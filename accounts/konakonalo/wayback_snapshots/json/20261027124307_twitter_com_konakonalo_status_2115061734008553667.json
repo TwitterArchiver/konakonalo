@@ -1,0 +1,121 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1939338058199191553",
+    "conversation_id": "2115061734008553667",
+    "created_at": "2026-10-27T12:43:07.000Z",
+    "display_text_range": [
+      0,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T13:43:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115061734008553667"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2115061734008553667",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "following",
+    "text": "前段时间timeline上全是中国人在和土耳其人吵架。我就一直想到我的土耳其室友。。她很害羞，和我说话的时候不会看我的眼睛。她的头发是可爱的毛茸茸的嬉皮士卷。她有一天凌晨在宿舍哭了，那天开着一个昏黄色的小灯，我抱了抱她。我和她说我一直想去伊斯坦布尔，她说那里确实有很多猫。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1939338058199191553",
+        "conversation_id": "2115061734008553667",
+        "created_at": "2026-10-27T12:43:07.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T13:43:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115061734008553667"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115061734008553667",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "following",
+        "text": "前段时间timeline上全是中国人在和土耳其人吵架。我就一直想到我的土耳其室友。。她很害羞，和我说话的时候不会看我的眼睛。她的头发是可爱的毛茸茸的嬉皮士卷。她有一天凌晨在宿舍哭了，那天开着一个昏黄色的小灯，我抱了抱她。我和她说我一直想去伊斯坦布尔，她说那里确实有很多猫。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T15:00:07.000Z",
+        "description": "🦔@maipianaini0930\n你花了30年3天零3秒才找到我。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "1939338058199191553",
+        "is_identity_verified": false,
+        "location": "98岁游生梦死",
+        "most_recent_tweet_id": "2115061734008553667",
+        "name": "九门之城发生一起带锯事故",
+        "pinned_tweet_id": "2102498623489786047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939338058199191553/1789184322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111012517153832960/KaigUPso_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 881,
+          "following_count": 462,
+          "like_count": 16081,
+          "listed_count": 1,
+          "media_count": 162,
+          "tweet_count": 2879
+        },
+        "url": "",
+        "username": "konakonalo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

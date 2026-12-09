@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1939338058199191553",
+    "conversation_id": "2111093168569749828",
+    "created_at": "2026-10-16T13:53:28.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T14:53:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111093168569749828"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1966598026539241474",
+          "start": 3,
+          "username": "snifprogamer"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111093168569749828",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3091
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110455828083839133",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @snifprogamer: estoy enojado: me corto\nestoy feliz: me corto\nestoy tranquilo: me corto\nestoy ansioso: me corto\nestoy horny: me corto\nest…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1939338058199191553",
+        "conversation_id": "2111093168569749828",
+        "created_at": "2026-10-16T13:53:28.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T14:53:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111093168569749828"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1966598026539241474",
+              "start": 3,
+              "username": "snifprogamer"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111093168569749828",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3091
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110455828083839133",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @snifprogamer: estoy enojado: me corto\nestoy feliz: me corto\nestoy tranquilo: me corto\nestoy ansioso: me corto\nestoy horny: me corto\nest…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1966598026539241474",
+        "conversation_id": "2110455828083839133",
+        "created_at": "2026-10-14T19:40:54.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T20:40:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110455828083839133"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110455828083839133",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 275,
+          "impression_count": 57245,
+          "like_count": 9175,
+          "quote_count": 29,
+          "reply_count": 20,
+          "retweet_count": 3091
+        },
+        "reply_settings": "everyone",
+        "text": "estoy enojado: me corto\nestoy feliz: me corto\nestoy tranquilo: me corto\nestoy ansioso: me corto\nestoy horny: me corto\nestoy triste: no me corto"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T15:00:07.000Z",
+        "description": "🦔@maipianaini0930\n你花了30年3天零3秒才找到我。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "1939338058199191553",
+        "is_identity_verified": false,
+        "location": "30年3天零3秒",
+        "most_recent_tweet_id": "2111093168569749828",
+        "name": "ᡕᠵデᡁ᠊╾━ 嘭！",
+        "pinned_tweet_id": "2102498623489786047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939338058199191553/1789184322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111012517153832960/KaigUPso_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 879,
+          "following_count": 467,
+          "like_count": 14876,
+          "listed_count": 1,
+          "media_count": 147,
+          "tweet_count": 2665
+        },
+        "url": "",
+        "username": "konakonalo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-12T20:21:36.000Z",
+        "description": "#shtwt #obslovtwt #edtwt\n\n𝘔𝘪𝘯𝘰𝘳!! — 𝘩𝘦/𝘩𝘪𝘮",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 6,
+                "start": 0,
+                "tag": "shtwt"
+              },
+              {
+                "end": 17,
+                "start": 7,
+                "tag": "obslovtwt"
+              },
+              {
+                "end": 24,
+                "start": 18,
+                "tag": "edtwt"
+              }
+            ]
+          }
+        },
+        "id": "1966598026539241474",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111075549317632433",
+        "name": "Snif tontito",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1966598026539241474/1783201655",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091413572614041600/KXTEMvQp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 97,
+          "following_count": 94,
+          "like_count": 4685,
+          "listed_count": 0,
+          "media_count": 70,
+          "tweet_count": 1127
+        },
+        "url": "",
+        "username": "snifprogamer",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

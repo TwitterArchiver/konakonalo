@@ -1,0 +1,200 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2108658042590138368"
+      ]
+    },
+    "author_id": "1939338058199191553",
+    "conversation_id": "2108658074601087068",
+    "created_at": "2026-10-09T20:37:16.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T21:37:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108658074601087068"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/A19yYv34jM",
+          "end": 33,
+          "expanded_url": "https://x.com/konakonalo/status/2108658074601087068/video/1",
+          "media_key": "13_2108658042590138368",
+          "start": 10,
+          "url": "https://t.co/A19yYv34jM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108658074601087068",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2108658042590138368"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "不得了我学会吐烟圈 https://t.co/A19yYv34jM"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 4580,
+        "height": 1080,
+        "media_key": "13_2108658042590138368",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108658042590138368/img/nWbuGq8TmGb11m-Y.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108658042590138368/pl/MFRcYm6m_oJWdZcY.m3u8"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108658042590138368/vid/avc1/1920x1080/12QIVYw-V-3OLKfp.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108658042590138368/vid/avc1/1280x720/CjFIyMOMy4QBl1uc.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108658042590138368/vid/avc1/480x270/FU-5EmlEJOlyh97m.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108658042590138368/vid/avc1/640x360/_MT_6Zc2hktUn7jq.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108658042590138368"
+          ]
+        },
+        "author_id": "1939338058199191553",
+        "conversation_id": "2108658074601087068",
+        "created_at": "2026-10-09T20:37:16.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T21:37:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108658074601087068"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/A19yYv34jM",
+              "end": 33,
+              "expanded_url": "https://x.com/konakonalo/status/2108658074601087068/video/1",
+              "media_key": "13_2108658042590138368",
+              "start": 10,
+              "url": "https://t.co/A19yYv34jM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108658074601087068",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2108658042590138368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不得了我学会吐烟圈 https://t.co/A19yYv34jM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T15:00:07.000Z",
+        "description": "🦔@maipianaini0930\n你花了30年3天零3秒才找到我。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "1939338058199191553",
+        "is_identity_verified": false,
+        "location": "30年3天零3秒",
+        "most_recent_tweet_id": "2108658074601087068",
+        "name": "ᡕᠵデᡁ᠊╾━ 嘭！",
+        "pinned_tweet_id": "2102498623489786047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939338058199191553/1789184322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107085317274730496/WkihyEZk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 791,
+          "following_count": 450,
+          "like_count": 14180,
+          "listed_count": 0,
+          "media_count": 137,
+          "tweet_count": 2509
+        },
+        "url": "",
+        "username": "konakonalo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

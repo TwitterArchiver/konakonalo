@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1939338058199191553",
+    "conversation_id": "2111083671419797705",
+    "created_at": "2026-10-16T13:15:43.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T14:15:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111083671419797705"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1571035152192503809",
+          "start": 3,
+          "username": "gkmilo_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111083671419797705",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1956
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110731868777881702",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gkmilo_: 50 anos atrás vladimir herzog foi encontrado “enforcado” com os joelhos no chão. não se esqueçam do que eles fazem com nossos…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 683,
+        "media_key": "3_2110731840453566464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUrTbP5XYAA7Zhe.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1939338058199191553",
+        "conversation_id": "2111083671419797705",
+        "created_at": "2026-10-16T13:15:43.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T14:15:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111083671419797705"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1571035152192503809",
+              "start": 3,
+              "username": "gkmilo_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111083671419797705",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1956
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110731868777881702",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gkmilo_: 50 anos atrás vladimir herzog foi encontrado “enforcado” com os joelhos no chão. não se esqueçam do que eles fazem com nossos…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110731840453566464"
+          ]
+        },
+        "author_id": "1571035152192503809",
+        "conversation_id": "2110731868777881702",
+        "created_at": "2026-10-15T13:57:47.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T14:57:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110731868777881702"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NxO4fh8bFS",
+              "end": 160,
+              "expanded_url": "https://x.com/gkmilo_/status/2110731868777881702/photo/1",
+              "media_key": "3_2110731840453566464",
+              "start": 137,
+              "url": "https://t.co/NxO4fh8bFS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110731868777881702",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2110731840453566464"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 369,
+          "impression_count": 66285,
+          "like_count": 12641,
+          "quote_count": 16,
+          "reply_count": 2,
+          "retweet_count": 1956
+        },
+        "reply_settings": "everyone",
+        "text": "50 anos atrás vladimir herzog foi encontrado “enforcado” com os joelhos no chão. não se esqueçam do que eles fazem com nossos cineastas. https://t.co/NxO4fh8bFS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T15:00:07.000Z",
+        "description": "🦔@maipianaini0930\n你花了30年3天零3秒才找到我。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "1939338058199191553",
+        "is_identity_verified": false,
+        "location": "30年3天零3秒",
+        "most_recent_tweet_id": "2111083671419797705",
+        "name": "ᡕᠵデᡁ᠊╾━ 嘭！",
+        "pinned_tweet_id": "2102498623489786047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939338058199191553/1789184322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111012517153832960/KaigUPso_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 879,
+          "following_count": 467,
+          "like_count": 14863,
+          "listed_count": 1,
+          "media_count": 147,
+          "tweet_count": 2661
+        },
+        "url": "",
+        "username": "konakonalo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-17T07:16:11.000Z",
+        "description": "a vida é difícil mas nois é ruim",
+        "id": "1571035152192503809",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111057059072409859",
+        "name": "sharkboy e lavagus",
+        "pinned_tweet_id": "1798695440168505360",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1571035152192503809/1723422716",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1857882177830019072/rxg_ybzp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 31,
+          "like_count": 5898,
+          "listed_count": 0,
+          "media_count": 63,
+          "tweet_count": 916
+        },
+        "url": "",
+        "username": "gkmilo_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

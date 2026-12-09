@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2108977086056869888"
+      ]
+    },
+    "author_id": "1939338058199191553",
+    "conversation_id": "2108977105166033302",
+    "created_at": "2026-10-10T17:44:59.000Z",
+    "display_text_range": [
+      0,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T18:44:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108977105166033302"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 21,
+          "start": 13,
+          "tag": "vapetwt"
+        },
+        {
+          "end": 29,
+          "start": 22,
+          "tag": "nictwt"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JaV9tIqWVV",
+          "end": 53,
+          "expanded_url": "https://x.com/konakonalo/status/2108977105166033302/video/1",
+          "media_key": "13_2108977086056869888",
+          "start": 30,
+          "url": "https://t.co/JaV9tIqWVV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108977105166033302",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2108977086056869888"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我真的学会了我会了我会了 #vapetwt #nictwt https://t.co/JaV9tIqWVV"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9134,
+        "height": 720,
+        "media_key": "13_2108977086056869888",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108977086056869888/img/r14-KM1TBOFXELRQ.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108977086056869888/vid/avc1/480x270/XNpycpNiHWcEq8Ug.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108977086056869888/vid/avc1/640x360/Ql9hWQfTjtsLzde8.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108977086056869888/vid/avc1/1280x720/u5q4lWqMfQInL9vi.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108977086056869888/pl/AqXWtNz69QFirBt7.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108977086056869888"
+          ]
+        },
+        "author_id": "1939338058199191553",
+        "conversation_id": "2108977105166033302",
+        "created_at": "2026-10-10T17:44:59.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T18:44:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108977105166033302"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 21,
+              "start": 13,
+              "tag": "vapetwt"
+            },
+            {
+              "end": 29,
+              "start": 22,
+              "tag": "nictwt"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JaV9tIqWVV",
+              "end": 53,
+              "expanded_url": "https://x.com/konakonalo/status/2108977105166033302/video/1",
+              "media_key": "13_2108977086056869888",
+              "start": 30,
+              "url": "https://t.co/JaV9tIqWVV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108977105166033302",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2108977086056869888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我真的学会了我会了我会了 #vapetwt #nictwt https://t.co/JaV9tIqWVV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T15:00:07.000Z",
+        "description": "🦔@maipianaini0930\n你花了30年3天零3秒才找到我。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "1939338058199191553",
+        "is_identity_verified": false,
+        "location": "30年3天零3秒",
+        "most_recent_tweet_id": "2108977105166033302",
+        "name": "ᡕᠵデᡁ᠊╾━ 嘭！",
+        "pinned_tweet_id": "2102498623489786047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939338058199191553/1789184322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107085317274730496/WkihyEZk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 837,
+          "following_count": 457,
+          "like_count": 14253,
+          "listed_count": 0,
+          "media_count": 138,
+          "tweet_count": 2529
+        },
+        "url": "",
+        "username": "konakonalo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

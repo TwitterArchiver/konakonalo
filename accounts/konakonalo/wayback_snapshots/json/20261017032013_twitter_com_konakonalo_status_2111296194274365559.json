@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111296186196144128"
+      ]
+    },
+    "author_id": "1939338058199191553",
+    "conversation_id": "2111296194274365559",
+    "created_at": "2026-10-17T03:20:13.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T04:20:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111296194274365559"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/8sWqK7cIHH",
+          "end": 35,
+          "expanded_url": "https://x.com/konakonalo/status/2111296194274365559/photo/1",
+          "media_key": "3_2111296186196144128",
+          "start": 12,
+          "url": "https://t.co/8sWqK7cIHH"
+        },
+        {
+          "display_url": "x.com/center_patriot…",
+          "end": 59,
+          "expanded_url": "https://twitter.com/center_patriot/status/2110380192736665682",
+          "start": 36,
+          "url": "https://t.co/noLlLpXt1B"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111296194274365559",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2111296186196144128"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110380192736665682",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "出走半生归来还是目田😳 https://t.co/8sWqK7cIHH https://t.co/noLlLpXt1B"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1600,
+        "media_key": "3_2111296186196144128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUzUsfnbsAAixwR.jpg",
+        "width": 1850
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111296186196144128"
+          ]
+        },
+        "author_id": "1939338058199191553",
+        "conversation_id": "2111296194274365559",
+        "created_at": "2026-10-17T03:20:13.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T04:20:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111296194274365559"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8sWqK7cIHH",
+              "end": 35,
+              "expanded_url": "https://x.com/konakonalo/status/2111296194274365559/photo/1",
+              "media_key": "3_2111296186196144128",
+              "start": 12,
+              "url": "https://t.co/8sWqK7cIHH"
+            },
+            {
+              "display_url": "x.com/center_patriot…",
+              "end": 59,
+              "expanded_url": "https://twitter.com/center_patriot/status/2110380192736665682",
+              "start": 36,
+              "url": "https://t.co/noLlLpXt1B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111296194274365559",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111296186196144128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110380192736665682",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "出走半生归来还是目田😳 https://t.co/8sWqK7cIHH https://t.co/noLlLpXt1B"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2080513143751532544",
+        "conversation_id": "2110380139557122445",
+        "created_at": "2026-10-14T14:40:21.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T15:40:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110380192736665682"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "SapplyValues Click here to start! SapplyValues is a political compass test that combines the questions of the Sapply test * with the UI of 8values. You will be presented by a statement, and then you will answer with your opinion on the statement, from Strongly Agree to Strongly Disagree, with each answer slightly affecting your scores. At the end of the quiz, your answers will be displayed on a political compass. * A few questions have been reworded as I feel some of them were poorly written. There are",
+              "display_url": "sapplyvalues.github.io",
+              "end": 29,
+              "expanded_url": "https://sapplyvalues.github.io/",
+              "start": 6,
+              "status": 200,
+              "title": "SapplyValues",
+              "unwound_url": "https://sapplyvalues.github.io/",
+              "url": "https://t.co/SWW21QOf5r"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110380192736665682",
+        "in_reply_to_user_id": "2080513143751532544",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 433,
+          "like_count": 1,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110380139557122445",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "link: https://t.co/SWW21QOf5r"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T15:00:07.000Z",
+        "description": "🦔@maipianaini0930\n你花了30年3天零3秒才找到我。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "1939338058199191553",
+        "is_identity_verified": false,
+        "location": "30年3天零3秒",
+        "most_recent_tweet_id": "2111296194274365559",
+        "name": "ᡕᠵデᡁ᠊╾━ 嘭！",
+        "pinned_tweet_id": "2102498623489786047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939338058199191553/1789184322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111012517153832960/KaigUPso_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 879,
+          "following_count": 455,
+          "like_count": 14914,
+          "listed_count": 1,
+          "media_count": 148,
+          "tweet_count": 2667
+        },
+        "url": "",
+        "username": "konakonalo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-24T04:40:33.000Z",
+        "description": "Right-National Liberal | Conservative | Minarchist | Tea Party enjoyer | Catholic ✝️ | 🇬🇧🇮🇹",
+        "id": "2080513143751532544",
+        "is_identity_verified": false,
+        "location": "United Kingdom",
+        "most_recent_tweet_id": "2111295710662684836",
+        "name": "Center-Con Patriot 🗽🟨",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2080513143751532544/1792174497",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111201811713437697/GLGAY_kT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 253,
+          "following_count": 634,
+          "like_count": 7810,
+          "listed_count": 3,
+          "media_count": 309,
+          "tweet_count": 3384
+        },
+        "url": "",
+        "username": "Center_Patriot",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

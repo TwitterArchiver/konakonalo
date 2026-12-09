@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1939338058199191553",
+    "conversation_id": "2111025989744816406",
+    "created_at": "2026-10-16T09:26:31.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T10:26:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111025989744816406"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1634793712302604289",
+          "start": 3,
+          "username": "1oonatism"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111025989744816406",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 19
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107396055176470556",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @1oonatism: 两个人一起死比什么都性感"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1939338058199191553",
+        "conversation_id": "2111025989744816406",
+        "created_at": "2026-10-16T09:26:31.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T10:26:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111025989744816406"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1634793712302604289",
+              "start": 3,
+              "username": "1oonatism"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111025989744816406",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107396055176470556",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @1oonatism: 两个人一起死比什么都性感"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1634793712302604289",
+        "conversation_id": "2107396055176470556",
+        "created_at": "2026-10-06T09:02:27.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T10:02:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107396055176470556"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107396055176470556",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2883,
+          "like_count": 82,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "reply_settings": "following",
+        "text": "两个人一起死比什么都性感"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T15:00:07.000Z",
+        "description": "🦔@maipianaini0930\n你花了30年3天零3秒才找到我。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "1939338058199191553",
+        "is_identity_verified": false,
+        "location": "30年3天零3秒",
+        "most_recent_tweet_id": "2111025989744816406",
+        "name": "ᡕᠵデᡁ᠊╾━ 嘭！",
+        "pinned_tweet_id": "2102498623489786047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939338058199191553/1789184322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111012517153832960/KaigUPso_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 879,
+          "following_count": 467,
+          "like_count": 14833,
+          "listed_count": 1,
+          "media_count": 147,
+          "tweet_count": 2660
+        },
+        "url": "",
+        "username": "konakonalo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-12T05:49:44.000Z",
+        "description": "认识我需要钱",
+        "id": "1634793712302604289",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111025043962724670",
+        "name": "່",
+        "pinned_tweet_id": "2097679362351128671",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108914108020162560/UhAVhD4m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11407,
+          "following_count": 128,
+          "like_count": 2474,
+          "listed_count": 14,
+          "media_count": 319,
+          "tweet_count": 1525
+        },
+        "url": "",
+        "username": "1oonatism",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

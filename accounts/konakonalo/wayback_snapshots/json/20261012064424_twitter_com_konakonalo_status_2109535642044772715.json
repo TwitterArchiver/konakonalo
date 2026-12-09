@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1939338058199191553",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      }
+    ],
+    "conversation_id": "2109327919969669228",
+    "created_at": "2026-10-12T06:44:24.000Z",
+    "display_text_range": [
+      31,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T07:44:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109535642044772715"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1947490238215163905",
+          "start": 0,
+          "username": "Chentailai666"
+        },
+        {
+          "end": 30,
+          "id": "1466949480343814146",
+          "start": 15,
+          "username": "CinemaScene404"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109535642044772715",
+    "in_reply_to_user_id": "1947490238215163905",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109533113101750309",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Chentailai666 @CinemaScene404 这是我第二喜欢的王家卫电影"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1939338058199191553",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2109327919969669228",
+        "created_at": "2026-10-12T06:44:24.000Z",
+        "display_text_range": [
+          31,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T07:44:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109535642044772715"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1947490238215163905",
+              "start": 0,
+              "username": "Chentailai666"
+            },
+            {
+              "end": 30,
+              "id": "1466949480343814146",
+              "start": 15,
+              "username": "CinemaScene404"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109535642044772715",
+        "in_reply_to_user_id": "1947490238215163905",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109533113101750309",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chentailai666 @CinemaScene404 这是我第二喜欢的王家卫电影"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1947490238215163905",
+        "conversation_id": "2109327919969669228",
+        "created_at": "2026-10-12T06:34:22.000Z",
+        "display_text_range": [
+          16,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T07:34:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109533113101750309"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1466949480343814146",
+              "start": 0,
+              "username": "CinemaScene404"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109533113101750309",
+        "in_reply_to_user_id": "1466949480343814146",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109327919969669228",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CinemaScene404 王家卫，确实好看。\n《春光乍泻》推荐。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T15:00:07.000Z",
+        "description": "🦔@maipianaini0930\n你花了30年3天零3秒才找到我。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "1939338058199191553",
+        "is_identity_verified": false,
+        "location": "30年3天零3秒",
+        "most_recent_tweet_id": "2109535642044772715",
+        "name": "ᡕᠵデᡁ᠊╾━ 嘭！",
+        "pinned_tweet_id": "2102498623489786047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939338058199191553/1789184322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109108437229694976/BGUytT2i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 879,
+          "following_count": 473,
+          "like_count": 14452,
+          "listed_count": 1,
+          "media_count": 143,
+          "tweet_count": 2607
+        },
+        "url": "",
+        "username": "konakonalo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-22T02:54:01.000Z",
+        "description": "JESUS SMELLS GOOD，FUCK HIM",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tailai-s-site.straw.page",
+                "end": 23,
+                "expanded_url": "https://tailai-s-site.straw.page/",
+                "start": 0,
+                "url": "https://t.co/Zk9iWCzlP5"
+              }
+            ]
+          }
+        },
+        "id": "1947490238215163905",
+        "is_identity_verified": false,
+        "location": "Nsfw18+",
+        "most_recent_tweet_id": "2109533113101750309",
+        "name": "耶稣香香的，想操📿",
+        "pinned_tweet_id": "2109113696240951438",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1947490238215163905/1790410003",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104618150348414976/RgtN9a_r_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 137,
+          "like_count": 14659,
+          "listed_count": 2,
+          "media_count": 187,
+          "tweet_count": 1508
+        },
+        "url": "https://t.co/Zk9iWCzlP5",
+        "username": "Chentailai666",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-04T01:56:33.000Z",
+        "description": "Cinema is a mirror by which we often see ourselves.\n\nFor Partnerships • DM or Email: cinemascene404@gmail.com",
+        "id": "1466949480343814146",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2109404172718121187",
+        "name": "Cinema Scene",
+        "pinned_tweet_id": "2099890736862789638",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1466949480343814146/1768637898",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1621132710650564609/-wWwcEnB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 107947,
+          "following_count": 1061,
+          "like_count": 50619,
+          "listed_count": 413,
+          "media_count": 9737,
+          "tweet_count": 17286
+        },
+        "url": "",
+        "username": "CinemaScene404",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108225191612719104"
+      ]
+    },
+    "author_id": "1939338058199191553",
+    "conversation_id": "2108225212307411176",
+    "created_at": "2026-10-08T15:57:14.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T16:57:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108225212307411176"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/k0t0UYC0Gh",
+          "end": 64,
+          "expanded_url": "https://x.com/konakonalo/status/2108225212307411176/photo/1",
+          "media_key": "3_2108225191612719104",
+          "start": 41,
+          "url": "https://t.co/k0t0UYC0Gh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108225212307411176",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108225191612719104"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我打算开除一些我小时候买的二次元美少母。。没钱了变卖一下家产，需要的请联系我。😳 https://t.co/k0t0UYC0Gh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1132,
+        "media_key": "3_2108225191612719104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUHrpFSbIAA6bOW.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108225191612719104"
+          ]
+        },
+        "author_id": "1939338058199191553",
+        "conversation_id": "2108225212307411176",
+        "created_at": "2026-10-08T15:57:14.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T16:57:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108225212307411176"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/k0t0UYC0Gh",
+              "end": 64,
+              "expanded_url": "https://x.com/konakonalo/status/2108225212307411176/photo/1",
+              "media_key": "3_2108225191612719104",
+              "start": 41,
+              "url": "https://t.co/k0t0UYC0Gh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108225212307411176",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108225191612719104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我打算开除一些我小时候买的二次元美少母。。没钱了变卖一下家产，需要的请联系我。😳 https://t.co/k0t0UYC0Gh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T15:00:07.000Z",
+        "description": "🦔@maipianaini0930\n你花了30年3天零3秒才找到我。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "1939338058199191553",
+        "is_identity_verified": false,
+        "location": "30年3天零3秒",
+        "most_recent_tweet_id": "2108225212307411176",
+        "name": "ᡕᠵデᡁ᠊╾━ 嘭！",
+        "pinned_tweet_id": "2102498623489786047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939338058199191553/1789184322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107085317274730496/WkihyEZk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 792,
+          "following_count": 449,
+          "like_count": 13985,
+          "listed_count": 0,
+          "media_count": 135,
+          "tweet_count": 2480
+        },
+        "url": "",
+        "username": "konakonalo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

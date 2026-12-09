@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1939338058199191553",
+    "conversation_id": "2109069760441020439",
+    "created_at": "2026-10-10T23:53:10.000Z",
+    "display_text_range": [
+      0,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T00:53:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109069760441020439"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1766472041861922816",
+          "start": 3,
+          "username": "lilissante"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109069760441020439",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5337
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108734501232968131",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lilissante: também queria beijar o amor da minha vida numa manifestação de esquerda"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1939338058199191553",
+        "conversation_id": "2109069760441020439",
+        "created_at": "2026-10-10T23:53:10.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T00:53:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109069760441020439"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1766472041861922816",
+              "start": 3,
+              "username": "lilissante"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109069760441020439",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5337
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108734501232968131",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lilissante: também queria beijar o amor da minha vida numa manifestação de esquerda"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1766472041861922816",
+        "conversation_id": "2108734501232968131",
+        "created_at": "2026-10-10T01:40:58.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T02:40:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108734501232968131"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108734501232968131",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 256,
+          "impression_count": 88040,
+          "like_count": 15350,
+          "quote_count": 227,
+          "reply_count": 34,
+          "retweet_count": 5337
+        },
+        "reply_settings": "everyone",
+        "text": "também queria beijar o amor da minha vida numa manifestação de esquerda"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T15:00:07.000Z",
+        "description": "🦔@maipianaini0930\n你花了30年3天零3秒才找到我。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "1939338058199191553",
+        "is_identity_verified": false,
+        "location": "30年3天零3秒",
+        "most_recent_tweet_id": "2109069760441020439",
+        "name": "ᡕᠵデᡁ᠊╾━ 嘭！",
+        "pinned_tweet_id": "2102498623489786047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939338058199191553/1789184322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107085317274730496/WkihyEZk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 877,
+          "following_count": 470,
+          "like_count": 14334,
+          "listed_count": 1,
+          "media_count": 140,
+          "tweet_count": 2546
+        },
+        "url": "",
+        "username": "konakonalo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-09T14:32:20.000Z",
+        "description": "𑣲⋆ I’m no freaking angel  ⠀⠀ ∞  ⠀⠀ https://t.co/ND5xClm8qP🪽་༘",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "sseramixx.ᅠ",
+                "end": 58,
+                "expanded_url": "http://sseramixx.xn--psd",
+                "start": 35,
+                "url": "https://t.co/ND5xClm8qP"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lirioopy.carrd.co",
+                "end": 23,
+                "expanded_url": "http://lirioopy.carrd.co",
+                "start": 0,
+                "url": "https://t.co/ihdP1sVM8Q"
+              }
+            ]
+          }
+        },
+        "id": "1766472041861922816",
+        "is_identity_verified": false,
+        "location": "20y 𓇗 any pronouns | (⚢) ",
+        "most_recent_tweet_id": "2109068283089437119",
+        "name": "delírio",
+        "pinned_tweet_id": "2098030559461007717",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1766472041861922816/1790472824",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108376460838719488/5AlrE-DF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1929,
+          "following_count": 1916,
+          "like_count": 73527,
+          "listed_count": 10,
+          "media_count": 2797,
+          "tweet_count": 40544
+        },
+        "url": "https://t.co/ihdP1sVM8Q",
+        "username": "lilissante",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

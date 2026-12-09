@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1939338058199191553",
+    "conversation_id": "2109251313758540152",
+    "created_at": "2026-10-11T11:55:37.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T12:55:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109251573134340268"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2109251573134340268",
+    "in_reply_to_user_id": "1939338058199191553",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109251313758540152",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "学校里现在我愿意说话一起玩的人很少很少了。好寂寞。好寂寞好寂寞好寂寞"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2109251305067974656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUWQ4vybEAAjXoA.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1939338058199191553",
+        "conversation_id": "2109251313758540152",
+        "created_at": "2026-10-11T11:55:37.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T12:55:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109251573134340268"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109251573134340268",
+        "in_reply_to_user_id": "1939338058199191553",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109251313758540152",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "学校里现在我愿意说话一起玩的人很少很少了。好寂寞。好寂寞好寂寞好寂寞"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109251305067974656"
+          ]
+        },
+        "author_id": "1939338058199191553",
+        "conversation_id": "2109251313758540152",
+        "created_at": "2026-10-11T11:54:35.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T12:54:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109251313758540152"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lJi0Ezueya",
+              "end": 134,
+              "expanded_url": "https://x.com/konakonalo/status/2109251313758540152/photo/1",
+              "media_key": "3_2109251305067974656",
+              "start": 111,
+              "url": "https://t.co/lJi0Ezueya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109251313758540152",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109251305067974656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "还是没办法接受学校里玩的很好聊的很来的两个关系紧密友人一个去德国了一个去荷兰了。寂寞。寂寞。我爱的人儿们去远方了。chinagirl。没有你们我感觉坚持下去如此困难。这是我红发的最后一天和去荷兰的友人出去乱晃她拍的我。😢 https://t.co/lJi0Ezueya"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T15:00:07.000Z",
+        "description": "🦔@maipianaini0930\n你花了30年3天零3秒才找到我。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "1939338058199191553",
+        "is_identity_verified": false,
+        "location": "30年3天零3秒",
+        "most_recent_tweet_id": "2109251573134340268",
+        "name": "ᡕᠵデᡁ᠊╾━ 嘭！",
+        "pinned_tweet_id": "2102498623489786047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939338058199191553/1789184322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109108437229694976/BGUytT2i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 877,
+          "following_count": 473,
+          "like_count": 14396,
+          "listed_count": 1,
+          "media_count": 141,
+          "tweet_count": 2585
+        },
+        "url": "",
+        "username": "konakonalo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

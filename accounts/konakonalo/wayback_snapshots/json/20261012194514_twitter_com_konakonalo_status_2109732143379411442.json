@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1939338058199191553",
+    "conversation_id": "2109732143379411442",
+    "created_at": "2026-10-12T19:45:14.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T20:45:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109732143379411442"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2064420860421922816",
+          "start": 3,
+          "username": "JiangsuOD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109732143379411442",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 119
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107398631791972619",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @JiangsuOD: 庆祝 150fo\n进行一个抽如奖吧！要求是关注评论转帖点赞一条龙\n第一名：10USDT+（Allyl 80mg/iso 150mg/pr20g 任选） 邮费 1.5U（可直接抵扣从 10U 里面） 一人\n第二名：5U +（Allyl 30mg/is…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1939338058199191553",
+        "conversation_id": "2109732143379411442",
+        "created_at": "2026-10-12T19:45:14.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T20:45:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109732143379411442"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2064420860421922816",
+              "start": 3,
+              "username": "JiangsuOD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109732143379411442",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 119
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107398631791972619",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @JiangsuOD: 庆祝 150fo\n进行一个抽如奖吧！要求是关注评论转帖点赞一条龙\n第一名：10USDT+（Allyl 80mg/iso 150mg/pr20g 任选） 邮费 1.5U（可直接抵扣从 10U 里面） 一人\n第二名：5U +（Allyl 30mg/is…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2064420860421922816",
+        "conversation_id": "2107398631791972619",
+        "created_at": "2026-10-06T09:12:42.000Z",
+        "display_text_range": [
+          0,
+          197
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T10:12:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107398631791972619"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107398631791972619",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 4977,
+          "like_count": 141,
+          "quote_count": 2,
+          "reply_count": 113,
+          "retweet_count": 119
+        },
+        "reply_settings": "everyone",
+        "text": "庆祝 150fo\n进行一个抽如奖吧！要求是关注评论转帖点赞一条龙\n第一名：10USDT+（Allyl 80mg/iso 150mg/pr20g 任选） 邮费 1.5U（可直接抵扣从 10U 里面） 一人\n第二名：5U +（Allyl 30mg/iso60mg/pr15g 任选）不包邮 两人\n第三名：3U /Allyl 30mg/iso60mg/pr15g 任选 不包邮 三人\n试剂仅限科研使用"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T15:00:07.000Z",
+        "description": "🦔@maipianaini0930\n你花了30年3天零3秒才找到我。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "1939338058199191553",
+        "is_identity_verified": false,
+        "location": "30年3天零3秒",
+        "most_recent_tweet_id": "2109732143379411442",
+        "name": "ᡕᠵデᡁ᠊╾━ 嘭！",
+        "pinned_tweet_id": "2102498623489786047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939338058199191553/1789184322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109108437229694976/BGUytT2i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 879,
+          "following_count": 472,
+          "like_count": 14469,
+          "listed_count": 1,
+          "media_count": 143,
+          "tweet_count": 2610
+        },
+        "url": "",
+        "username": "konakonalo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-09T18:55:53.000Z",
+        "description": "小麦是小麦（1161/pr/酸奶葡萄/iso/Allyl）\n欢迎来小窝玩 https://t.co/nVg3tD3Rzm",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/JiangsuXCMG",
+                "end": 60,
+                "expanded_url": "https://t.me/JiangsuXCMG",
+                "start": 37,
+                "url": "https://t.co/nVg3tD3Rzm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/odjiangsu",
+                "end": 23,
+                "expanded_url": "http://t.me/odjiangsu",
+                "start": 0,
+                "url": "https://t.co/xGyg7R9GoU"
+              }
+            ]
+          }
+        },
+        "id": "2064420860421922816",
+        "is_identity_verified": false,
+        "location": "云龙湖巨人观浮尸",
+        "most_recent_tweet_id": "2109658844783952353",
+        "name": "小麦（pr/1161/iso/allyl/酸奶葡萄在售）",
+        "pinned_tweet_id": "2103383680114950285",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2064420860421922816/1782828583",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064434295473831936/-S3RujVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 321,
+          "following_count": 110,
+          "like_count": 469,
+          "listed_count": 0,
+          "media_count": 30,
+          "tweet_count": 77
+        },
+        "url": "https://t.co/xGyg7R9GoU",
+        "username": "JiangsuOD",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

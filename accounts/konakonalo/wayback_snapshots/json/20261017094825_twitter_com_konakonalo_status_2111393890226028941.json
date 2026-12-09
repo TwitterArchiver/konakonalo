@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1939338058199191553",
+    "conversation_id": "2111364925776097733",
+    "created_at": "2026-10-17T09:48:25.000Z",
+    "display_text_range": [
+      13,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T10:48:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111393890226028941"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1357864454029942784",
+          "start": 0,
+          "username": "returnsizer"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111393890226028941",
+    "in_reply_to_user_id": "1357864454029942784",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111364925776097733",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@returnsizer atols是我最喜欢的p主"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1939338058199191553",
+        "conversation_id": "2111364925776097733",
+        "created_at": "2026-10-17T09:48:25.000Z",
+        "display_text_range": [
+          13,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T10:48:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111393890226028941"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1357864454029942784",
+              "start": 0,
+              "username": "returnsizer"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111393890226028941",
+        "in_reply_to_user_id": "1357864454029942784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111364925776097733",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@returnsizer atols是我最喜欢的p主"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1357864454029942784",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          },
+          {
+            "domain": {
+              "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+              "id": "122",
+              "name": "Fictional Character"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Anime/Game ",
+              "id": "1138508942156345344",
+              "name": "Anime & game music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          }
+        ],
+        "conversation_id": "2111364925776097733",
+        "created_at": "2026-10-17T07:53:20.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T08:53:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111364925776097733"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111364925776097733",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 245,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "說說你認為真正重要的十張Vocaloid專輯\n\n我先來！\n\nUnhappy refrain\nATOLS/MIKU 2\nMikgazer\nPresent\nNo title+\n八日目、雨が止む前に。\n奈落の虹\nPANDORA VOXX complete\nセビアレコード\nトンデモ未来空奏図"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T15:00:07.000Z",
+        "description": "🦔@maipianaini0930\n你花了30年3天零3秒才找到我。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "1939338058199191553",
+        "is_identity_verified": false,
+        "location": "30年3天零3秒",
+        "most_recent_tweet_id": "2111393890226028941",
+        "name": "ᡕᠵデᡁ᠊╾━ 嘭！",
+        "pinned_tweet_id": "2102498623489786047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939338058199191553/1789184322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111012517153832960/KaigUPso_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 879,
+          "following_count": 456,
+          "like_count": 14983,
+          "listed_count": 1,
+          "media_count": 147,
+          "tweet_count": 2670
+        },
+        "url": "",
+        "username": "konakonalo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-06T01:31:36.000Z",
+        "description": "DM OK \nTheirs/Them/She/Hers\nCN/EN\nVOCALOID P/Bedroom Producer\nFrom Nekokostore @nekokostore\nContact:hedgehogsonik@outlook.com or nekokostore@kittymail.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 91,
+                "start": 79,
+                "username": "nekokostore"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yorihim3.bandcamp.com",
+                "end": 23,
+                "expanded_url": "https://yorihim3.bandcamp.com",
+                "start": 0,
+                "url": "https://t.co/E5a9QIwK96"
+              }
+            ]
+          }
+        },
+        "id": "1357864454029942784",
+        "is_identity_verified": false,
+        "location": "勃立神社",
+        "most_recent_tweet_id": "2111366904577405130",
+        "name": "Rockflos123Σ(っ °Д °;)っ",
+        "pinned_tweet_id": "2108566023209443734",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1357864454029942784/1775732681",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102716282932183040/Zw-BNa0w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 346,
+          "following_count": 2346,
+          "like_count": 25319,
+          "listed_count": 4,
+          "media_count": 274,
+          "tweet_count": 2633
+        },
+        "url": "https://t.co/E5a9QIwK96",
+        "username": "returnsizer",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114471566482309120"
+      ],
+      "media_source_tweet_id": [
+        "2114471569661493282"
+      ]
+    },
+    "author_id": "1939338058199191553",
+    "conversation_id": "2114845181677801890",
+    "created_at": "2026-10-26T22:22:37.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T23:22:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114845181677801890"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2957741071",
+          "start": 3,
+          "username": "mchamp_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ZD0ccGlwtS",
+          "end": 36,
+          "expanded_url": "https://x.com/mchamp_/status/2114471569661493282/photo/1",
+          "media_key": "3_2114471566482309120",
+          "start": 13,
+          "url": "https://t.co/ZD0ccGlwtS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114845181677801890",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2114471566482309120"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114471569661493282",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mchamp_: https://t.co/ZD0ccGlwtS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 800,
+        "media_key": "3_2114471566482309120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVgcr8_XgAAa5cW.jpg",
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114471566482309120"
+          ],
+          "media_source_tweet_id": [
+            "2114471569661493282"
+          ]
+        },
+        "author_id": "1939338058199191553",
+        "conversation_id": "2114845181677801890",
+        "created_at": "2026-10-26T22:22:37.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T23:22:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114845181677801890"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2957741071",
+              "start": 3,
+              "username": "mchamp_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZD0ccGlwtS",
+              "end": 36,
+              "expanded_url": "https://x.com/mchamp_/status/2114471569661493282/photo/1",
+              "media_key": "3_2114471566482309120",
+              "start": 13,
+              "url": "https://t.co/ZD0ccGlwtS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114845181677801890",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2114471566482309120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114471569661493282",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mchamp_: https://t.co/ZD0ccGlwtS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114471566482309120"
+          ]
+        },
+        "author_id": "2957741071",
+        "conversation_id": "2114471569661493282",
+        "created_at": "2026-10-25T21:38:01.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T22:38:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114471569661493282"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZD0ccGlwtS",
+              "end": 23,
+              "expanded_url": "https://x.com/mchamp_/status/2114471569661493282/photo/1",
+              "media_key": "3_2114471566482309120",
+              "start": 0,
+              "url": "https://t.co/ZD0ccGlwtS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114471569661493282",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2114471566482309120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 19,
+          "impression_count": 3514,
+          "like_count": 191,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/ZD0ccGlwtS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T15:00:07.000Z",
+        "description": "🦔@maipianaini0930\n你花了30年3天零3秒才找到我。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "1939338058199191553",
+        "is_identity_verified": false,
+        "location": "98岁游生梦死",
+        "most_recent_tweet_id": "2114845181677801890",
+        "name": "九门之城发生一起带锯事故",
+        "pinned_tweet_id": "2102498623489786047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939338058199191553/1789184322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111012517153832960/KaigUPso_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 878,
+          "following_count": 457,
+          "like_count": 16015,
+          "listed_count": 1,
+          "media_count": 160,
+          "tweet_count": 2855
+        },
+        "url": "",
+        "username": "konakonalo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-01-03T22:13:46.000Z",
+        "description": "moodboard/brand/regular guy.\nhttps://t.co/YZjU0KLED9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "instagram.com/hybridclothing",
+                "end": 52,
+                "expanded_url": "http://www.instagram.com/hybridclothing",
+                "start": 29,
+                "url": "https://t.co/YZjU0KLED9"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "hybridclothing.cc",
+                "end": 23,
+                "expanded_url": "https://hybridclothing.cc",
+                "start": 0,
+                "url": "https://t.co/NRVuHwnUTy"
+              }
+            ]
+          }
+        },
+        "id": "2957741071",
+        "is_identity_verified": false,
+        "location": "Toronto, Ontario",
+        "most_recent_tweet_id": "2114823282360750279",
+        "name": "asdf9p78ddkghlasf3",
+        "pinned_tweet_id": "2106406826057380240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2957741071/1627070523",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1608541722769752064/Kac93zIG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33789,
+          "following_count": 226,
+          "like_count": 16790,
+          "listed_count": 145,
+          "media_count": 8698,
+          "tweet_count": 18355
+        },
+        "url": "https://t.co/NRVuHwnUTy",
+        "username": "mchamp_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

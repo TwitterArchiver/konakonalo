@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1939338058199191553",
+    "conversation_id": "2108784957049246140",
+    "created_at": "2026-10-10T05:29:21.000Z",
+    "display_text_range": [
+      15,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T06:29:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108791978599358794"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1947490238215163905",
+          "start": 0,
+          "username": "Chentailai666"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108791978599358794",
+    "in_reply_to_user_id": "1947490238215163905",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108791437110526314",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Chentailai666 爱是向外的无关自我的，自怜则是忽视一切向内。我觉得自怜生出恨，所以说恨在爱的反面。我讨厌仇恨和暴力"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1939338058199191553",
+        "conversation_id": "2108784957049246140",
+        "created_at": "2026-10-10T05:29:21.000Z",
+        "display_text_range": [
+          15,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T06:29:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108791978599358794"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1947490238215163905",
+              "start": 0,
+              "username": "Chentailai666"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108791978599358794",
+        "in_reply_to_user_id": "1947490238215163905",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108791437110526314",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chentailai666 爱是向外的无关自我的，自怜则是忽视一切向内。我觉得自怜生出恨，所以说恨在爱的反面。我讨厌仇恨和暴力"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1947490238215163905",
+        "conversation_id": "2108784957049246140",
+        "created_at": "2026-10-10T05:27:12.000Z",
+        "display_text_range": [
+          12,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T06:27:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108791437110526314"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1939338058199191553",
+              "start": 0,
+              "username": "konakonalo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108791437110526314",
+        "in_reply_to_user_id": "1939338058199191553",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108784957049246140",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@konakonalo 你对爱的反面是这样看的啊🤔我觉得爱的反面是忽视，拒绝，不在乎。恨是独立于这个体系之外的东西，所以显得很可悲却强烈。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T15:00:07.000Z",
+        "description": "🦔@maipianaini0930\n你花了30年3天零3秒才找到我。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "1939338058199191553",
+        "is_identity_verified": false,
+        "location": "30年3天零3秒",
+        "most_recent_tweet_id": "2108791978599358794",
+        "name": "ᡕᠵデᡁ᠊╾━ 嘭！",
+        "pinned_tweet_id": "2102498623489786047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939338058199191553/1789184322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107085317274730496/WkihyEZk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 796,
+          "following_count": 451,
+          "like_count": 14197,
+          "listed_count": 0,
+          "media_count": 138,
+          "tweet_count": 2516
+        },
+        "url": "",
+        "username": "konakonalo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-22T02:54:01.000Z",
+        "description": "JESUS SMELLS GOOD，FUCK HIM",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tailai-s-site.straw.page",
+                "end": 23,
+                "expanded_url": "https://tailai-s-site.straw.page/",
+                "start": 0,
+                "url": "https://t.co/Zk9iWCzlP5"
+              }
+            ]
+          }
+        },
+        "id": "1947490238215163905",
+        "is_identity_verified": false,
+        "location": "Nsfw18+",
+        "most_recent_tweet_id": "2108791437110526314",
+        "name": "耶稣香香的，想操📿",
+        "pinned_tweet_id": "2102999137205768278",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1947490238215163905/1790410003",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104618150348414976/RgtN9a_r_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30,
+          "following_count": 130,
+          "like_count": 13908,
+          "listed_count": 2,
+          "media_count": 182,
+          "tweet_count": 1430
+        },
+        "url": "https://t.co/Zk9iWCzlP5",
+        "username": "Chentailai666",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

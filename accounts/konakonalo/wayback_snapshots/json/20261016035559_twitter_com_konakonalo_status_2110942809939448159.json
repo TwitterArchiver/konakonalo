@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110781868350357504"
+      ],
+      "media_source_tweet_id": [
+        "2110781880882880571"
+      ]
+    },
+    "author_id": "1939338058199191553",
+    "conversation_id": "2110942809939448159",
+    "created_at": "2026-10-16T03:55:59.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T04:55:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110942809939448159"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2076285665650831360",
+          "start": 3,
+          "username": "mettazashi3"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/zRuVeOxKMM",
+          "end": 40,
+          "expanded_url": "https://x.com/mettazashi3/status/2110781880882880571/photo/1",
+          "media_key": "3_2110781868350357504",
+          "start": 17,
+          "url": "https://t.co/zRuVeOxKMM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110942809939448159",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2110781868350357504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 833
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110781880882880571",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mettazashi3: https://t.co/zRuVeOxKMM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1108,
+        "media_key": "3_2110781868350357504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUsA7QVbwAANrcR.jpg",
+        "width": 1477
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110781868350357504"
+          ],
+          "media_source_tweet_id": [
+            "2110781880882880571"
+          ]
+        },
+        "author_id": "1939338058199191553",
+        "conversation_id": "2110942809939448159",
+        "created_at": "2026-10-16T03:55:59.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T04:55:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110942809939448159"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2076285665650831360",
+              "start": 3,
+              "username": "mettazashi3"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zRuVeOxKMM",
+              "end": 40,
+              "expanded_url": "https://x.com/mettazashi3/status/2110781880882880571/photo/1",
+              "media_key": "3_2110781868350357504",
+              "start": 17,
+              "url": "https://t.co/zRuVeOxKMM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110942809939448159",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2110781868350357504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 833
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110781880882880571",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mettazashi3: https://t.co/zRuVeOxKMM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110781868350357504"
+          ]
+        },
+        "author_id": "2076285665650831360",
+        "conversation_id": "2110781880882880571",
+        "created_at": "2026-10-15T17:16:31.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T18:16:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110781880882880571"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zRuVeOxKMM",
+              "end": 23,
+              "expanded_url": "https://x.com/mettazashi3/status/2110781880882880571/photo/1",
+              "media_key": "3_2110781868350357504",
+              "start": 0,
+              "url": "https://t.co/zRuVeOxKMM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110781880882880571",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2110781868350357504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 199,
+          "impression_count": 26050,
+          "like_count": 2934,
+          "quote_count": 94,
+          "reply_count": 6,
+          "retweet_count": 833
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/zRuVeOxKMM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T15:00:07.000Z",
+        "description": "🦔@maipianaini0930\n你花了30年3天零3秒才找到我。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "1939338058199191553",
+        "is_identity_verified": false,
+        "location": "30年3天零3秒",
+        "most_recent_tweet_id": "2110942809939448159",
+        "name": "ᡕᠵデᡁ᠊╾━ 嘭！",
+        "pinned_tweet_id": "2102498623489786047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939338058199191553/1789184322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109108437229694976/BGUytT2i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 879,
+          "following_count": 467,
+          "like_count": 14804,
+          "listed_count": 1,
+          "media_count": 147,
+          "tweet_count": 2656
+        },
+        "url": "",
+        "username": "konakonalo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-12T12:40:53.000Z",
+        "description": "本垢@mettazashi37564解凍までこっち\n【@senketsu37564】\n(mv)https://t.co/4PHabdJId6\nゲボhttps://t.co/9pprYL7O7u",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 2,
+                "username": "mettazashi37564"
+              },
+              {
+                "end": 41,
+                "start": 27,
+                "username": "senketsu37564"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "m.youtube.com/channel/UCSDIN…",
+                "end": 70,
+                "expanded_url": "https://m.youtube.com/channel/UCSDIN5KRF2cHvHnQ35fbemQ?ra=m",
+                "start": 47,
+                "url": "https://t.co/4PHabdJId6"
+              },
+              {
+                "display_url": "instagram.com/senketsu_metta…",
+                "end": 96,
+                "expanded_url": "https://www.instagram.com/senketsu_mettazashi37564/",
+                "start": 73,
+                "url": "https://t.co/9pprYL7O7u"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "m.youtube.com/@realotakugebo…",
+                "end": 23,
+                "expanded_url": "https://m.youtube.com/@realotakugebo?ra=m",
+                "start": 0,
+                "url": "https://t.co/L4uWpa7TIu"
+              }
+            ]
+          }
+        },
+        "id": "2076285665650831360",
+        "is_identity_verified": false,
+        "location": "個人チャンネル",
+        "most_recent_tweet_id": "2110923813143908511",
+        "name": "鮮血A子ちゃん 滅多刺しひろくん 11/12 club asia単独",
+        "pinned_tweet_id": "2076306080414707739",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2076285665650831360/1784523351",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093160347167600640/4_S5wtGQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5603,
+          "following_count": 6,
+          "like_count": 1039,
+          "listed_count": 2,
+          "media_count": 98,
+          "tweet_count": 410
+        },
+        "url": "https://t.co/L4uWpa7TIu",
+        "username": "mettazashi3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

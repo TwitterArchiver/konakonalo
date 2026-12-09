@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1939338058199191553",
+    "conversation_id": "2114828828417970225",
+    "created_at": "2026-10-27T03:12:07.000Z",
+    "display_text_range": [
+      13,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T04:12:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114918036109156394"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2054808444142755840",
+          "start": 0,
+          "username": "yinghuo1529"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114918036109156394",
+    "in_reply_to_user_id": "2054808444142755840",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114911318499352597",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yinghuo1529 哇啊啊啊好神秘的词汇量我学习"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1939338058199191553",
+        "conversation_id": "2114828828417970225",
+        "created_at": "2026-10-27T03:12:07.000Z",
+        "display_text_range": [
+          13,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T04:12:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114918036109156394"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2054808444142755840",
+              "start": 0,
+              "username": "yinghuo1529"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114918036109156394",
+        "in_reply_to_user_id": "2054808444142755840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114911318499352597",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yinghuo1529 哇啊啊啊好神秘的词汇量我学习"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054808444142755840",
+        "conversation_id": "2114828828417970225",
+        "created_at": "2026-10-27T02:45:26.000Z",
+        "display_text_range": [
+          12,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T03:45:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114911318499352597"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1939338058199191553",
+              "start": 0,
+              "username": "konakonalo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114911318499352597",
+        "in_reply_to_user_id": "1939338058199191553",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114828828417970225",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@konakonalo 虽然我们做事不仅老逼老吊还喜欢磨逼蹭吊 张嘴喜欢逼大胡话但是我们不会背后舔毛比也不一比吊糟（展示词汇量）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T15:00:07.000Z",
+        "description": "🦔@maipianaini0930\n你花了30年3天零3秒才找到我。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "1939338058199191553",
+        "is_identity_verified": false,
+        "location": "98岁游生梦死",
+        "most_recent_tweet_id": "2114918036109156394",
+        "name": "九门之城发生一起带锯事故",
+        "pinned_tweet_id": "2102498623489786047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939338058199191553/1789184322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111012517153832960/KaigUPso_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 879,
+          "following_count": 460,
+          "like_count": 16052,
+          "listed_count": 1,
+          "media_count": 160,
+          "tweet_count": 2866
+        },
+        "url": "",
+        "username": "konakonalo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-14T06:18:34.000Z",
+        "description": "你好 我是荧惑 如果你感到眼熟 那就是我——\n——\n顺直男/双相/overdose/血图猎奇爱好者/",
+        "id": "2054808444142755840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114911967785935221",
+        "name": "荧惑",
+        "pinned_tweet_id": "2063976937203413025",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054808444142755840/1778739774",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103604152253456384/4RF4LCfD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 145,
+          "following_count": 233,
+          "like_count": 490,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 416
+        },
+        "url": "",
+        "username": "yinghuo1529",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114762617533157376",
+        "3_2114762623405199360"
+      ],
+      "media_source_tweet_id": [
+        "2114762628086280458",
+        "2114762628086280458"
+      ]
+    },
+    "author_id": "1939338058199191553",
+    "conversation_id": "2114866488435970478",
+    "created_at": "2026-10-26T23:47:17.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T00:47:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114866488435970478"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1021705402352906240",
+          "start": 3,
+          "username": "L_ladetective"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/bAtap89qUy",
+          "end": 62,
+          "expanded_url": "https://x.com/L_ladetective/status/2114762628086280458/photo/1",
+          "media_key": "3_2114762617533157376",
+          "start": 39,
+          "url": "https://t.co/bAtap89qUy"
+        },
+        {
+          "display_url": "pic.x.com/bAtap89qUy",
+          "end": 62,
+          "expanded_url": "https://x.com/L_ladetective/status/2114762628086280458/photo/1",
+          "media_key": "3_2114762623405199360",
+          "start": 39,
+          "url": "https://t.co/bAtap89qUy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114866488435970478",
+    "lang": "fr",
+    "media_metadata": [
+      {
+        "media_key": "3_2114762617533157376"
+      },
+      {
+        "media_key": "3_2114762623405199360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 60
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114762628086280458",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @L_ladetective: J'ai TELLEMENT hâte https://t.co/bAtap89qUy"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3034,
+        "media_key": "3_2114762617533157376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVklZWpW0AAYG3q.jpg",
+        "width": 1890
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2114762623405199360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVklZshXEAA11lO.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114762617533157376",
+            "3_2114762623405199360"
+          ],
+          "media_source_tweet_id": [
+            "2114762628086280458",
+            "2114762628086280458"
+          ]
+        },
+        "author_id": "1939338058199191553",
+        "conversation_id": "2114866488435970478",
+        "created_at": "2026-10-26T23:47:17.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T00:47:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114866488435970478"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1021705402352906240",
+              "start": 3,
+              "username": "L_ladetective"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/bAtap89qUy",
+              "end": 62,
+              "expanded_url": "https://x.com/L_ladetective/status/2114762628086280458/photo/1",
+              "media_key": "3_2114762617533157376",
+              "start": 39,
+              "url": "https://t.co/bAtap89qUy"
+            },
+            {
+              "display_url": "pic.x.com/bAtap89qUy",
+              "end": 62,
+              "expanded_url": "https://x.com/L_ladetective/status/2114762628086280458/photo/1",
+              "media_key": "3_2114762623405199360",
+              "start": 39,
+              "url": "https://t.co/bAtap89qUy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114866488435970478",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "3_2114762617533157376"
+          },
+          {
+            "media_key": "3_2114762623405199360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 60
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114762628086280458",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @L_ladetective: J'ai TELLEMENT hâte https://t.co/bAtap89qUy"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114762617533157376",
+            "3_2114762623405199360"
+          ]
+        },
+        "author_id": "1021705402352906240",
+        "conversation_id": "2114762628086280458",
+        "created_at": "2026-10-26T16:54:35.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T17:54:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114762628086280458"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bAtap89qUy",
+              "end": 43,
+              "expanded_url": "https://x.com/L_ladetective/status/2114762628086280458/photo/1",
+              "media_key": "3_2114762617533157376",
+              "start": 20,
+              "url": "https://t.co/bAtap89qUy"
+            },
+            {
+              "display_url": "pic.x.com/bAtap89qUy",
+              "end": 43,
+              "expanded_url": "https://x.com/L_ladetective/status/2114762628086280458/photo/1",
+              "media_key": "3_2114762623405199360",
+              "start": 20,
+              "url": "https://t.co/bAtap89qUy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114762628086280458",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "3_2114762617533157376"
+          },
+          {
+            "media_key": "3_2114762623405199360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 364,
+          "impression_count": 55215,
+          "like_count": 3967,
+          "quote_count": 31,
+          "reply_count": 19,
+          "retweet_count": 60
+        },
+        "reply_settings": "everyone",
+        "text": "J'ai TELLEMENT hâte https://t.co/bAtap89qUy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T15:00:07.000Z",
+        "description": "🦔@maipianaini0930\n你花了30年3天零3秒才找到我。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "1939338058199191553",
+        "is_identity_verified": false,
+        "location": "98岁游生梦死",
+        "most_recent_tweet_id": "2114866488435970478",
+        "name": "九门之城发生一起带锯事故",
+        "pinned_tweet_id": "2102498623489786047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939338058199191553/1789184322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111012517153832960/KaigUPso_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 879,
+          "following_count": 460,
+          "like_count": 16034,
+          "listed_count": 1,
+          "media_count": 160,
+          "tweet_count": 2860
+        },
+        "url": "",
+        "username": "konakonalo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-07-24T10:35:25.000Z",
+        "description": "Fleur du Mal                                                                              \n13h12 | pv @Lauckylukebb",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 115,
+                "start": 102,
+                "username": "Lauckylukebb"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "boxd.it/beS2N",
+                "end": 23,
+                "expanded_url": "https://boxd.it/beS2N",
+                "start": 0,
+                "url": "https://t.co/S5PmAT3VA4"
+              }
+            ]
+          }
+        },
+        "id": "1021705402352906240",
+        "is_identity_verified": false,
+        "location": "Paris ",
+        "most_recent_tweet_id": "2114847275578986987",
+        "name": "l'eau ★☆",
+        "pinned_tweet_id": "2110477412890718238",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1021705402352906240/1764099628",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1920762687178305536/BjSmiLV8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1255,
+          "following_count": 367,
+          "like_count": 149208,
+          "listed_count": 6,
+          "media_count": 659,
+          "tweet_count": 9528
+        },
+        "url": "https://t.co/S5PmAT3VA4",
+        "username": "L_ladetective",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
